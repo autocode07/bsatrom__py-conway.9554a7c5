@@ -120,7 +120,8 @@ class Game:
 
     def stop(self):
         """Stop a game currently running on a background thread."""
-        self._thread_active = False
+        """TODO: Implement this function"""
+        pass
 
     def run_generation(self):
         """
