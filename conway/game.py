@@ -42,16 +42,19 @@ class Game:
         self.current_board = deepcopy(self.seed)
         self.state = GameState.READY
 
-    def _count_live_cells(self, grid_state: list) -> int:
+    def _count_live_cells(self, grid_state: list) ->int:
         """
         Count the number of live cells in a provided X by Y grid.
 
         Positional arguments:
         grid_state -- An X by Y two-dimensional list with 1 and 0 values.
         """
-        return len([col_val
-                    for row in grid_state
-                    for col_val in row if col_val == 1])
+        count = 0
+        for row in grid_state:
+            for cell in row:
+                if cell == 1:
+                    count += 1
+        return count
 
     def _create_zeros(self) -> list:
         """
