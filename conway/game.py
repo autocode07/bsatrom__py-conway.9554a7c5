@@ -3,6 +3,8 @@ from enum import Enum
 from threading import Thread
 
 
+from enum import Enum
+
 class GameState(Enum):
     READY = 1
     RUNNING = 2
