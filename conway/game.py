@@ -58,9 +58,7 @@ class Game:
         Initialize the board with all cells "dead" or off. Based on the
         provided board_size, returns a two-dimensional list of zeros.
         """
-        cols, rows = self.board_size
-        dim_one = [0 for row in range(rows)]
-        return [dim_one[:] for col in range(cols)]
+        return [[0 for _ in range(self.board_size)] for _ in range(self.board_size)]
 
     def _num_neighbors(self, row: int, column: int) -> int:
         """
