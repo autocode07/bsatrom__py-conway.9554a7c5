@@ -118,10 +118,6 @@ class Game:
         thread.start()
         self._thread_active = True
 
-    def stop(self):
-        """Stop a game currently running on a background thread."""
-        self._thread_active = False
-
     def run_generation(self):
         """
         Enumerate over every element and determine its number of neighbors
