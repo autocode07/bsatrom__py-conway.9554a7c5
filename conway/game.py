@@ -74,18 +74,6 @@ class Game:
         """
         neighbors = 0
         num_cols, num_rows = self.board_size
-
-        # Build up a set of possible coordinates to check
-        # and then iterate over that set to get a count,
-        # ignoring those values that exist outside of the grid
-        neighbor_set = {(row - 1, column - 1),
-                        (row - 1, column),
-                        (row - 1, column + 1),
-                        (row, column - 1),
-                        (row, column + 1),
-                        (row + 1, column - 1),
-                        (row + 1, column),
-                        (row + 1, column + 1)}
         for n_row, n_col in neighbor_set:
             # if row == 0, don't check the row above
             # if col == 0, don't check the column before
